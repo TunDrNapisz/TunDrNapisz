@@ -1,6 +1,6 @@
 ### Hi, I'm Naffiz 👋
 
-Final-year **Artificial Intelligence** student at Universiti Teknikal Malaysia Melaka (UTeM), focused on Computer Vision and Deep Learning. I build end-to-end AI systems — from model training to deployment — using Machine Learning, LLMs, and Retrieval-Augmented Generation.
+Final-year **Artificial Intelligence** student at Universiti Teknikal Malaysia Melaka (UTeM), focused on Computer Vision and Deep Learning. I build end-to-end AI systems from model training to deployment using Machine Learning, LLMs, and Retrieval-Augmented Generation.
 
 Currently seeking an internship where I can contribute to real-world technical projects.
 
