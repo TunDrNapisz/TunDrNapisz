@@ -5,8 +5,8 @@ Final-year **Artificial Intelligence** student at Universiti Teknikal Malaysia M
 Currently seeking an internship where I can contribute to real-world technical projects.
 
 - 🔭 Currently building AI-powered detection and recommendation systems
-- 🌱 Exploring LLM integration (RAG, Ollama, Groq) in production pipelines
-- 🎓 CGPA 3.61 | Dean's List (UTeM & PSIS)
+- 🌱 Exploring LLM integration (RAG, Ollama, Groq, Gemini, OpenAI, Claude) in production pipelines
+- 🎓 CGPA 3.70 | Dean's List (UTeM & PSIS)
 - 🌏 International Mobility Program @ Zhejiang University of Technology, China
 - 📫 Reach me at naffizsazali02@gmail.com
 
